@@ -8,7 +8,7 @@
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
   <meta name="theme-color" content="#101d39">
-  <meta name="design-version" content="starry-backgrounds-topic-photos-v2">
+  <meta name="design-version" content="starry-decision-lab-v3">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://zianhong97-create.github.io/rules-of-the-road/">
   <meta property="og:title" content="Rules of the Road | Jason Hong">
@@ -534,6 +534,72 @@ h1 span {display:block}
   @media(prefers-reduced-motion:reduce) {.chapter .rule-title .mo-w.is-pending,.statement .mo-w.is-pending {color:var(--ink)}}
 }
 @media print {.art-backdrop,.hero-art-credit,.topic-photo,.art-dialog {display:none!important}.chapter-notes {padding:0;backdrop-filter:none}}
+
+.reading-progress {position:absolute;left:0;bottom:-1px;appearance:none;width:100%;height:3px;border:0;background:transparent;color:var(--accent)}
+.reading-progress::-webkit-progress-bar {background:transparent}
+.reading-progress::-webkit-progress-value {background:var(--accent)}
+.reading-progress::-moz-progress-bar {background:var(--accent)}
+.decision .action-checklist {list-style:none;padding:0}
+.action-checklist li+li {margin-top:.55rem}
+.action-checklist label {display:flex;align-items:start;gap:.65rem;min-height:44px;cursor:pointer}
+.action-check {width:18px;height:18px;flex:none;margin:.3rem 0 0;accent-color:var(--accent)}
+.action-checklist label:has(input:checked) span {color:var(--muted);text-decoration:line-through;text-decoration-color:var(--accent)}
+.decision-lab {margin-top:1.3rem;border-top:1px solid var(--line);scroll-margin-top:calc(var(--bar) + 25px)}
+.decision-lab summary {display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:56px;cursor:pointer;font-size:.9rem;font-weight:650;list-style:none}
+.decision-lab summary::-webkit-details-marker {display:none}
+.decision-lab summary:hover {color:var(--accent)}
+.lab-mark {font-size:1.5rem;font-weight:400;line-height:1;transition:transform 180ms ease}
+.decision-lab[open] .lab-mark {transform:rotate(45deg)}
+.decision-lab.has-choice summary::before {content:'✓';color:var(--accent);font-size:1rem}
+.decision-lab.has-choice summary span:first-child {margin-right:auto}
+.lab-content {padding-top:.5rem}
+.lab-content h3 {font:400 clamp(1.7rem,2.5vw,2.4rem)/1.13 var(--font-display);margin:.6rem 0 1rem;letter-spacing:-.015em;text-wrap:balance}
+.lab-options {padding:0;margin:0;border:0;display:grid;gap:.5rem}
+.lab-options label {display:flex;align-items:start;gap:.6rem;min-height:48px;padding:.8rem;border:1px solid var(--line);font-size:.85rem;line-height:1.45;cursor:pointer;transition:border-color 160ms,background 160ms}
+.lab-options input {flex:none;width:17px;height:17px;margin:.15rem 0 0;accent-color:var(--accent)}
+.lab-options label:hover,.lab-options label:has(input:checked) {border-color:var(--accent);background:var(--tint)}
+.lab-feedback {margin-top:1rem;padding-left:.8rem;border-left:2px solid var(--accent);font-size:.84rem;line-height:1.6}
+.lab-save {display:inline-flex;align-items:center;gap:.4rem;min-height:44px;font-size:.8rem;margin-top:.25rem}
+.scenario-presets {display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;background:color-mix(in srgb,var(--bg) 95%,transparent);border:1px solid var(--line);border-bottom:0;padding:16px 22px;backdrop-filter:blur(12px)}
+.scenario-presets>.minor-heading {margin-right:auto}
+.scenario-presets button,.text-button {min-height:44px;padding:.45rem .8rem;border:1px solid var(--line);border-radius:3px;color:var(--ink);background:transparent;font-size:.78rem;font-weight:600;transition:background 150ms,border-color 150ms,transform 150ms}
+.scenario-presets button:hover,.text-button:hover {border-color:var(--accent);background:var(--tint);transform:translateY(-2px)}
+.scenario-presets button:active,.text-button:active {transform:translateY(1px)}
+.scenario-presets .preset-selected {border-color:var(--accent);color:var(--accent)}
+.preset-status {flex-basis:100%;font-size:.72rem;color:var(--muted)}
+.preset-status:empty {display:none}
+.docket .practice-start {display:flex;justify-content:space-between;gap:.6rem;border:0;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.8rem;font-size:.85rem;color:var(--accent)}
+.practice-dock {position:fixed;right:var(--edge);bottom:22px;z-index:4;display:flex;align-items:center;gap:1.1rem;min-height:46px;padding:.55rem .9rem;background:#101d39f0;color:#f5edda;border:1px solid #e7d6a680;box-shadow:0 4px 24px #0003;font-size:.76rem;font-weight:600;text-decoration:none;backdrop-filter:blur(10px);transition:transform 160ms,opacity 160ms}
+.practice-dock:hover {transform:translateY(-2px);border-color:#f1cd6e}
+.practice-dock #dock-count {color:#f1cd6e;font-variant-numeric:tabular-nums}
+.practice-dock.dock-hidden {opacity:0;pointer-events:none}
+.practice-dock.dock-hidden:focus-visible {opacity:1;pointer-events:auto}
+.decision-log {gap:2rem 3rem}
+.decision-log .log-intro p {max-width:55ch}
+.log-counts {display:flex;flex-wrap:wrap;gap:.65rem 1.5rem;padding-block:1rem;font-size:.78rem;color:var(--muted)}
+.log-counts strong {font:400 2rem/1 var(--font-display);color:var(--accent)}
+.decision-log #save-status {font-size:.72rem}
+.log-next {align-self:center;min-width:0}
+.log-next>label {display:block;font-size:.85rem;font-weight:600;margin-bottom:.6rem}
+.log-next textarea {width:100%;min-height:130px;resize:vertical;padding:.8rem;font:inherit;font-size:.9rem;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
+.log-next textarea::placeholder {color:var(--muted);opacity:1}
+.log-actions {display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.8rem}
+.log-actions .button {font-size:.8rem;cursor:pointer}
+#log-status {margin-top:.5rem;font-size:.73rem;min-height:1.2em}
+.log-list {grid-column:1/-1;list-style:none;padding:0;border-top:1px solid var(--line)}
+.log-list li {border-bottom:1px solid var(--line)}
+.log-list a {display:grid;grid-template-columns:2.2rem 1fr 1.5rem;align-items:center;gap:1rem;min-height:74px;padding:.85rem .5rem;text-decoration:none;transition:background 160ms}
+.log-list a:hover {background:var(--tint)}
+.log-number {font-size:.78rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.log-list strong {display:block;font-weight:600;font-size:.85rem}
+.log-choice {display:block;font-size:.77rem;color:var(--muted);margin-top:.2rem}
+.log-list .has-choice .log-check {color:var(--accent)}
+.random-prompt {grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
+.random-prompt p {font-size:.85rem}
+@media(max-width:900px){.scenario-presets>.minor-heading{flex-basis:100%}.decision-log {gap:1.5rem}.log-actions .button {padding-inline:.7rem}}
+@media(max-width:670px){.scenario-presets{padding:16px;gap:.5rem}.scenario-presets button{font-size:.72rem;padding-inline:.6rem}.decision-log {grid-template-columns:minmax(0,1fr)}.practice-dock {right:18px;bottom:calc(16px + env(safe-area-inset-bottom));gap:.75rem}.log-list a{gap:.6rem;grid-template-columns:1.5rem 1fr 1rem}.footer{padding-bottom:90px}}
+@media(prefers-reduced-motion:reduce){.lab-mark,.practice-dock,.scenario-presets button,.text-button {transition:none}}
+@media print {.action-check {display:none}.action-checklist label {display:block;min-height:0}.decision .action-checklist {list-style:disc;padding-left:1.2em}.action-checklist label:has(input:checked) span {color:inherit;text-decoration:none}.action-checklist li+li {margin-top:0}.practice-start {display:none!important}}
 </style>
 </head>
 <body id="top" data-palette="night">
@@ -547,6 +613,7 @@ h1 span {display:block}
         <button class="print-button" type="button" hidden>Print playbook <span aria-hidden="true">↗</span></button>
       </nav>
     </div>
+    <progress class="reading-progress no-print" max="100" value="0" aria-label="Reading progress"></progress>
   </header>
   <main>
     <section class="hero hero--split" data-palette="night" data-enter aria-labelledby="title">
@@ -572,6 +639,7 @@ h1 span {display:block}
             <span class="minor-heading">Worksheets</span>
             <a href="#cash-check">Cash</a><a href="#capacity-check">Capacity</a><a href="#exit-check">Exit offers</a>
           </div>
+          <a class="practice-start" href="#my-playbook">Build your decision log <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
       <p class="hero-art-credit">Vincent van Gogh · <a href="https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg" target="_blank" rel="noopener">The Starry Night, 1889</a></p>
@@ -596,8 +664,9 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>The weight-loss vignette made me ask what customers valued about the program and why they stopped buying. The Perfect Fitness founder gave me another reason to check. Most people in a focus group said they would buy his first fitness product after watching the full commercial. The real ads failed to sustain sales. Perfect Pushup was easier to demonstrate because buyers already knew the exercise.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>I would talk to people who passed or did not come back. I want to hear what they bought instead and see what they actually did. If they valued the guidance and rarely reordered the supplements, I would offer a simpler paid program through a channel they already use. I would set a budget, an end date, and a minimum number of paid repeat orders before starting.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Ask what a lost customer bought instead and what made that option easier to choose.</li><li>Decide in advance what paid demand would justify another round of spending.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="validate-0"><span>Ask what a lost customer bought instead and what made that option easier to choose.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="validate-1"><span>Decide in advance what paid demand would justify another round of spending.</span></label></li></ul></div>
           
+          <details class="decision-lab no-print" id="lab-validate"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Validate the idea</p><h3 id="lab-title-validate">Five interviews are enthusiastic, but nobody has paid. Where would you put the next $500?</h3><fieldset class="lab-options" aria-labelledby="lab-title-validate"><label><input type="radio" name="lab-validate" data-lab="validate" value="0"><span>Offer a small paid trial</span></label><label><input type="radio" name="lab-validate" data-lab="validate" value="1"><span>Buy inventory for a larger launch</span></label><label><input type="radio" name="lab-validate" data-lab="validate" value="2"><span>Spend it all on a new brand identity</span></label></fieldset><p class="lab-feedback" id="feedback-validate" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
@@ -614,13 +683,14 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Perfect Pushup paid its factory half at order and half at shipment. Retailer payments could take another 60 to 90 days. The founder eased the pressure by negotiating five installments. Perfect Pullup taught me to check a different part of the deal. When the product sold slowly, Walmart reduced the price from $79 to $39 and charged the company for the difference.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>Before agreeing to a large order, I would put every payment and receipt on the same timeline. I would also work through a late payment and a retailer markdown. If either case takes cash below what I need for payroll and existing orders, I would ask for a smaller first shipment, a customer deposit, or better supplier terms before accepting.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Write down the largest cash outlay, the date it occurs, and when the order pays it back.</li><li>Read the markdown, returns, and payment clauses before treating the invoice as cash.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="accept-0"><span>Write down the largest cash outlay, the date it occurs, and when the order pays it back.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="accept-1"><span>Read the markdown, returns, and payment clauses before treating the invoice as cash.</span></label></li></ul></div>
           <p class="print-only example-print">Example. Pay a $15,000 deposit on day 0 and $15,000 at shipment on day 30. Collect $41,000 after deductions on day 105. The peak cash needed is $30,000. Factory payments start 105 days before collection. Cash left after factory cost is $11,000, before other expenses.</p><a class="worksheet-link no-print" href="#cash-check">Try the cash worksheet <span aria-hidden="true">↓</span></a>
+          <details class="decision-lab no-print" id="lab-accept"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Accept an order</p><h3 id="lab-title-accept">A retailer doubles its order. Your cash cannot cover the factory payments. What would you negotiate first?</h3><fieldset class="lab-options" aria-labelledby="lab-title-accept"><label><input type="radio" name="lab-accept" data-lab="accept" value="0"><span>Smaller shipments or better payment terms</span></label><label><input type="radio" name="lab-accept" data-lab="accept" value="1"><span>Accept now and solve the cash gap later</span></label><label><input type="radio" name="lab-accept" data-lab="accept" value="2"><span>Turn down every future retail order</span></label></fieldset><p class="lab-feedback" id="feedback-accept" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
     <section class="cash-section section" id="cash-check" data-chapter="accept" data-palette="river" aria-labelledby="cash-heading" style="--h:1">
-      <div class="wrap">
+      <div class="wrap"><div class="scenario-presets no-print" role="group" aria-label="Accept an order scenarios"><span class="minor-heading">Try a scenario</span><button type="button" data-preset="accept:delay">Payment terms: 105 days</button><button type="button" data-preset="accept:markdown">Deductions: $10,000</button><button type="button" data-preset="accept:reset">Reset amounts</button><p class="preset-status" data-preset-status="accept" role="status"></p></div>
   <form class="calculator frame" aria-labelledby="cash-heading" autocomplete="off">
     <div>
       <p class="kicker">Order worksheet</p>
@@ -674,8 +744,9 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Rod’s attorneys believed he had a strong case, but the court read the patent more narrowly than he expected. Some customer projects paused during the dispute. The customers’ development teams understood why he was defending his work, while their legal and commercial teams wanted to stay out of the case.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>I used to budget mainly for the cost of defending the patent. Now I would also forecast what happens if a major customer pauses work and the next payment slips. Before buying equipment for a rollout, I would find out who can halt it and check which other customers or products could cover the cost if the project stops.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Identify who inside the customer’s company can put the project on hold.</li><li>Work out whether cash can cover legal costs, delayed payments, and equipment already ordered.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="protect-0"><span>Identify who inside the customer’s company can put the project on hold.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="protect-1"><span>Work out whether cash can cover legal costs, delayed payments, and equipment already ordered.</span></label></li></ul></div>
           
+          <details class="decision-lab no-print" id="lab-protect"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Protect operations</p><h3 id="lab-title-protect">A customer pauses a rollout during a patent dispute. What do you do this week?</h3><fieldset class="lab-options" aria-labelledby="lab-title-protect"><label><input type="radio" name="lab-protect" data-lab="protect" value="0"><span>Map who can restart it and forecast the cash delay</span></label><label><input type="radio" name="lab-protect" data-lab="protect" value="1"><span>Wait for the legal verdict before changing the budget</span></label><label><input type="radio" name="lab-protect" data-lab="protect" value="2"><span>Order more equipment to show confidence</span></label></fieldset><p class="lab-feedback" id="feedback-protect" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
@@ -692,13 +763,14 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Health-Ade was making about 9,500 cases a week against orders for 12,000 to 15,000. Vanessa Dew said the team allocated cases using volume, visibility, and profitability. She also explained the shortage to customers directly. For a large retailer the company could not yet supply nationally, it started with a small set of Los Angeles stores.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>Before class, I would have waited until there was enough capacity to take on the retailer. I would now reserve stock for orders we had already committed to, then offer a pilot with the rest. I would compare margin and reorder rates before adding stores. I would accept slower expansion if a larger launch meant breaking existing commitments or borrowing to build capacity before the demand had held up.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Write a weekly allocation rule so the sales team can give customers a consistent answer.</li><li>Agree on what the pilot needs to show before committing to more stores or equipment.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="scale-0"><span>Write a weekly allocation rule so the sales team can give customers a consistent answer.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="scale-1"><span>Agree on what the pilot needs to show before committing to more stores or equipment.</span></label></li></ul></div>
           <p class="print-only example-print">Capacity example. With 9,500 cases available, 12,000 existing orders and a 1,000-case pilot request, filling existing orders first still leaves them 2,500 short. Giving the pilot 1,000 cases raises that shortfall to 3,500.</p><a class="worksheet-link no-print" href="#capacity-check">Try allocating capacity <span aria-hidden="true">↓</span></a>
+          <details class="decision-lab no-print" id="lab-scale"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Expand capacity</p><h3 id="lab-title-scale">A national retailer wants a launch while existing orders already exceed capacity. What would you propose?</h3><fieldset class="lab-options" aria-labelledby="lab-title-scale"><label><input type="radio" name="lab-scale" data-lab="scale" value="0"><span>A limited pilot with an explicit allocation rule</span></label><label><input type="radio" name="lab-scale" data-lab="scale" value="1"><span>Promise national coverage immediately</span></label><label><input type="radio" name="lab-scale" data-lab="scale" value="2"><span>Give inventory to whoever calls most often</span></label></fieldset><p class="lab-feedback" id="feedback-scale" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
     <section class="cash-section section" id="capacity-check" data-chapter="scale" data-palette="grove" aria-labelledby="capacity-heading" style="--h:1">
-      <div class="wrap">
+      <div class="wrap"><div class="scenario-presets no-print" role="group" aria-label="Expand capacity scenarios"><span class="minor-heading">Try a scenario</span><button type="button" data-preset="scale:capacity">Capacity: 11,875 cases</button><button type="button" data-preset="scale:demand">15,000 existing orders</button><button type="button" data-preset="scale:reset">Reset amounts</button><p class="preset-status" data-preset-status="scale" role="status"></p></div>
   <form class="calculator frame exercise" autocomplete="off" aria-labelledby="capacity-heading">
     <div>
       <p class="kicker">Health-Ade worksheet</p>
@@ -750,8 +822,9 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Michael Caito’s company was growing when an investor pressed him to explain what was driving it. Sales were up, but Michael could not answer the harder questions. He brought in a coach and built a routine around planning, performance, and accountability. The team put an owner and a date on each action and came back to check progress.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>I would start with a decision that keeps landing on my desk, such as whether to expedite a late order. I would give it to one manager with a spending limit and clear reasons to escalate. At the weekly review, I would look at delivery, cost, and repeat problems. If the manager still needs me to make the same call, I would ask which information or authority is missing.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Give each recurring decision one owner, a limit, and an escalation rule.</li><li>Review the few measures that would show a problem before it appears in revenue.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="lead-0"><span>Give each recurring decision one owner, a limit, and an escalation rule.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="lead-1"><span>Review the few measures that would show a problem before it appears in revenue.</span></label></li></ul></div>
           
+          <details class="decision-lab no-print" id="lab-lead"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Lead the team</p><h3 id="lab-title-lead">A manager still sends you the same routine decisions after you delegate them. What would you change?</h3><fieldset class="lab-options" aria-labelledby="lab-title-lead"><label><input type="radio" name="lab-lead" data-lab="lead" value="0"><span>Clarify authority, information, and escalation limits</span></label><label><input type="radio" name="lab-lead" data-lab="lead" value="1"><span>Take every decision back permanently</span></label><label><input type="radio" name="lab-lead" data-lab="lead" value="2"><span>Measure only whether revenue keeps growing</span></label></fieldset><p class="lab-feedback" id="feedback-lead" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
@@ -778,8 +851,9 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Lori had two CFOs review Parcel Pending’s five-year forecast. Health-Ade used outside capital to build manufacturing capacity. That gave it room to produce more and also reduced the founders’ ownership. Investors’ interest in an eventual sale became part of the decision.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>I would price the next milestone and ask someone with operating experience to challenge my forecast. If a small retail pilot could answer the next question, I would fund that first. Before raising enough to build a facility, I would check whether we could pay for it if sales came in slower and ask how much control and time I would give investors in return.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Write down what the money will pay for, how long it will last, and what result would justify raising more.</li><li>Compare the ownership, decision rights, and expectations for an exit before choosing an investor.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="finance-0"><span>Write down what the money will pay for, how long it will last, and what result would justify raising more.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="finance-1"><span>Compare the ownership, decision rights, and expectations for an exit before choosing an investor.</span></label></li></ul></div>
           
+          <details class="decision-lab no-print" id="lab-finance"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Raise capital</p><h3 id="lab-title-finance">An investor offers enough for a facility before a small pilot has proved repeat demand. What would you clarify?</h3><fieldset class="lab-options" aria-labelledby="lab-title-finance"><label><input type="radio" name="lab-finance" data-lab="finance" value="0"><span>The next milestone, downside cash needs, and investor rights</span></label><label><input type="radio" name="lab-finance" data-lab="finance" value="1"><span>Only the size of the check</span></label><label><input type="radio" name="lab-finance" data-lab="finance" value="2"><span>Nothing until the cash account is nearly empty</span></label></fieldset><p class="lab-feedback" id="feedback-finance" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
@@ -796,13 +870,14 @@ h1 span {display:block}
         <div class="chapter-notes">
           <div class="note"><h3 class="minor-heading">What happened</h3><p>Rob said the sale of Overnight Express released him from around $5 million to $7 million in personal guarantees. He also said he was able to leave because the senior managers could already run the company. Those details made me think differently about what I would count as a successful sale.</p></div>
           <div class="note"><h3 class="minor-heading">What I would do</h3><p>Before meeting buyers, I would write down the cash I need at closing, the guarantees I need released, and how long I am willing to stay. I would get key contracts and financial records ready, have managers handle important customer decisions, and choose advisors who know the industry. I might prefer a lower offer if it releases the guarantees and gives the team a clear handover.</p></div>
-          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul><li>Compare cash at closing, contingent payments, remaining liability, and time required after the sale.</li><li>Check which customer programs the buyer plans to keep and who will own those relationships after closing.</li></ul></div>
+          <div class="decision"><h3 class="minor-heading">Before I decide</h3><ul class="action-checklist"><li><label><input type="checkbox" class="action-check" data-step="exit-0"><span>Compare cash at closing, contingent payments, remaining liability, and time required after the sale.</span></label></li><li><label><input type="checkbox" class="action-check" data-step="exit-1"><span>Check which customer programs the buyer plans to keep and who will own those relationships after closing.</span></label></li></ul></div>
           <p class="print-only example-print">Exit example. At 50% of the earn-out, Offer A would pay $3.9 million with $750,000 in guarantees remaining and a 24-month handover. Offer B would pay $3.85 million, release the guarantees, and require six months.</p><a class="worksheet-link no-print" href="#exit-check">Compare two offers <span aria-hidden="true">↓</span></a>
+          <details class="decision-lab no-print" id="lab-exit"><summary><span>Try a founder decision</span><span class="lab-mark" aria-hidden="true">+</span></summary><div class="lab-content"><p class="minor-heading">Practice scenario · Prepare to exit</p><h3 id="lab-title-exit">The higher headline offer keeps your guarantees and requires a long handover. What belongs in your comparison?</h3><fieldset class="lab-options" aria-labelledby="lab-title-exit"><label><input type="radio" name="lab-exit" data-lab="exit" value="0"><span>Closing cash, contingent pay, guarantees, and time</span></label><label><input type="radio" name="lab-exit" data-lab="exit" value="1"><span>Headline price alone</span></label><label><input type="radio" name="lab-exit" data-lab="exit" value="2"><span>Whether the buyer promises the process will be simple</span></label></fieldset><p class="lab-feedback" id="feedback-exit" role="status">Choose a next step to see its tradeoff.</p><a class="lab-save" href="#my-playbook">View your decision log <span aria-hidden="true">↗</span></a></div></details>
         </div>
       </div>
     </section>
     <section class="cash-section section" id="exit-check" data-chapter="exit" data-palette="night" aria-labelledby="offers-heading" style="--h:1">
-      <div class="wrap">
+      <div class="wrap"><div class="scenario-presets no-print" role="group" aria-label="Prepare to exit scenarios"><span class="minor-heading">Try a scenario</span><button type="button" data-preset="exit:none">No earn-out received</button><button type="button" data-preset="exit:full">Full earn-out received</button><button type="button" data-preset="exit:handover">Leave within 6 months</button><button type="button" data-preset="exit:reset">Reset terms</button><p class="preset-status" data-preset-status="exit" role="status"></p></div>
   <form class="calculator frame exercise" autocomplete="off" aria-labelledby="offers-heading">
     <div>
       <p class="kicker">Overnight Express worksheet</p>
@@ -839,6 +914,7 @@ h1 span {display:block}
     <p class="exercise-feedback" id="exit-feedback" role="status">Offer B meets both of your requirements.</p>
   </form></div>
     </section>
+<section class="cash-section section no-print" id="my-playbook" data-palette="night" aria-labelledby="log-title"><div class="wrap"><div class="decision-log calculator"><div class="log-intro"><p class="kicker">Your decision log</p><h2 id="log-title">What would you do next?</h2><p>The seven practice scenarios capture your choices as you go. Use the action checklists to mark what you have worked through.</p><div class="log-counts"><span><strong id="decision-count">0</strong> / 7 decisions tried</span><span><strong id="action-count">0</strong> / 14 checks completed</span></div><p id="save-status">Saved in this browser. Your practice choices are separate from Jason’s course reflections.</p></div><div class="log-next"><label for="personal-note">One action I would take next</label><textarea id="personal-note" rows="4" maxlength="1000" placeholder="Name the decision, the next test, and what would make you reconsider."></textarea><div class="log-actions"><button class="button" id="export-log" type="button">Download my decisions <span aria-hidden="true">↓</span></button><button class="text-button" id="reset-log" type="button">Reset my practice</button></div><p id="log-status" role="status"></p></div><ol class="log-list"><li data-log="validate"><a href="#lab-validate"><span class="log-number">01</span><span><strong>Validate the idea</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="accept"><a href="#lab-accept"><span class="log-number">02</span><span><strong>Accept an order</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="protect"><a href="#lab-protect"><span class="log-number">03</span><span><strong>Protect operations</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="scale"><a href="#lab-scale"><span class="log-number">04</span><span><strong>Expand capacity</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="lead"><a href="#lab-lead"><span class="log-number">05</span><span><strong>Lead the team</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="finance"><a href="#lab-finance"><span class="log-number">06</span><span><strong>Raise capital</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li><li data-log="exit"><a href="#lab-exit"><span class="log-number">07</span><span><strong>Prepare to exit</strong><span class="log-choice">Choose a next step in this chapter.</span></span><span class="log-check" aria-hidden="true">↗</span></a></li></ol><div class="random-prompt"><p>Want to start with a different decision?</p><button type="button" class="text-button" id="random-decision">Give me a scenario <span aria-hidden="true">↗</span></button></div></div></div></section>
     <section class="statement section" data-palette="night" data-moment="word-highlight" aria-labelledby="closing">
       <div class="wrap">
         <p class="kicker">Final check</p>
@@ -849,6 +925,7 @@ h1 span {display:block}
   </main>
   <footer class="footer"><div class="wrap"><span>Jason Hong · BAEP 553</span><p class="art-credits">Background paintings: Vincent van Gogh, public domain · Wikimedia Commons / The Met. Topic photographs: Unsplash; illustrative, not photographs of the cases. Open a photo for its photographer and source. <a href="https://unsplash.com/license" target="_blank" rel="noopener">Photo license</a>.</p></div></footer>
   <dialog class="art-dialog" aria-label="Photo viewer"><button class="art-close" type="button" aria-label="Close photo">Close ×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+  <a class="practice-dock no-print" href="#my-playbook" hidden><span>My decisions</span><span id="dock-count">0 / 7</span></a>
   <script type="module">function estimateCash({ factory, invoice, deposit, ship, terms, deduction }) {
   const amounts = [factory, invoice, deposit, ship, terms, deduction];
   if (amounts.some(value => !Number.isFinite(value) || value < 0) || deposit > 100) return null;
@@ -1190,6 +1267,122 @@ document.querySelectorAll('[data-photo]').forEach(button => button.addEventListe
 }));
 artDialog.querySelector('.art-close').addEventListener('click', () => artDialog.close());
 artDialog.addEventListener('click', event => { if (event.target === artDialog) artDialog.close(); });
-</script>
+
+function bindDecisionLab(challenges,rules) {
+  const storageKey='rules-of-the-road-practice-v1';
+  const blank=()=>({choices:{},checks:{},note:''});
+  let state=blank();
+  let storageAvailable=true;
+  try {
+    const stored=JSON.parse(localStorage.getItem(storageKey)||'null');
+    if(stored&&typeof stored==='object') {
+      for(const rule of rules) {
+        const choice=stored.choices?.[rule.id];
+        if(Number.isInteger(choice)&&choice>=0&&choice<challenges[rule.id].options.length) state.choices[rule.id]=choice;
+        rule.check.forEach((_,index)=>{const key=rule.id+'-'+index;if(stored.checks?.[key]===true)state.checks[key]=true;});
+      }
+      if(typeof stored.note==='string')state.note=stored.note.slice(0,1000);
+    }
+  } catch {storageAvailable=false;}
+  const note=document.getElementById('personal-note');
+  function save() {
+    try {localStorage.setItem(storageKey,JSON.stringify(state));storageAvailable=true;} catch {storageAvailable=false;}
+    document.getElementById('save-status').textContent=storageAvailable?'Saved in this browser. Your practice choices are separate from Jason’s course reflections.':'Kept for this visit. Download your decisions to keep a copy.';
+  }
+  function render() {
+    const count=Object.keys(state.choices).length;
+    document.getElementById('decision-count').textContent=count;
+    document.getElementById('dock-count').textContent=count+' / 7';
+    document.getElementById('action-count').textContent=Object.values(state.checks).filter(Boolean).length;
+    for(const rule of rules) {
+      const choice=state.choices[rule.id];
+      const chosen=Number.isInteger(choice);
+      const row=document.querySelector('[data-log="'+rule.id+'"]');
+      row.classList.toggle('has-choice',chosen);
+      row.querySelector('.log-choice').textContent=chosen?challenges[rule.id].options[choice][0]:'Choose a next step in this chapter.';
+      row.querySelector('.log-check').textContent=chosen?'✓':'↗';
+      document.getElementById('feedback-'+rule.id).textContent=chosen?challenges[rule.id].options[choice][1]:'Choose a next step to see its tradeoff.';
+      document.getElementById('lab-'+rule.id).classList.toggle('has-choice',chosen);
+      for(const input of document.querySelectorAll('[data-lab="'+rule.id+'"]'))input.checked=chosen&&Number(input.value)===choice;
+    }
+    for(const input of document.querySelectorAll('[data-step]'))input.checked=Boolean(state.checks[input.dataset.step]);
+  }
+  document.querySelectorAll('[data-lab]').forEach(input=>input.addEventListener('change',()=>{
+    state.choices[input.dataset.lab]=Number(input.value);save();render();
+  }));
+  document.querySelectorAll('[data-step]').forEach(input=>input.addEventListener('change',()=>{
+    state.checks[input.dataset.step]=input.checked;save();render();
+  }));
+  note.value=state.note;
+  note.addEventListener('input',()=>{state.note=note.value;save();});
+  document.getElementById('reset-log').addEventListener('click',()=>{
+    state=blank();note.value='';save();render();
+    document.getElementById('log-status').textContent='Your practice choices, checks, and note have been reset.';
+  });
+  document.getElementById('export-log').addEventListener('click',()=>{
+    const lines=['MY RULES OF THE ROAD — DECISION LOG','Practice scenarios based on Jason Hong’s BAEP 553 playbook.',''];
+    for(const rule of rules) {
+      const choice=state.choices[rule.id];
+      lines.push(rule.stage,challenges[rule.id].question,Number.isInteger(choice)?'My next step: '+challenges[rule.id].options[choice][0]:'My next step: Not selected yet.');
+      if(Number.isInteger(choice))lines.push('Tradeoff: '+challenges[rule.id].options[choice][1]);
+      rule.check.forEach((item,index)=>lines.push((state.checks[rule.id+'-'+index]?'[x] ':'[ ] ')+item));lines.push('');
+    }
+    lines.push('ONE ACTION I WOULD TAKE NEXT',state.note||'Not written yet.','','Interactive playbook: https://zianhong97-create.github.io/rules-of-the-road/');
+    const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));
+    const link=document.createElement('a');link.href=url;link.download='My Rules of the Road - Decisions.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    document.getElementById('log-status').textContent='Your decision log has been downloaded.';
+  });
+  let previousRandom='';
+  function openChallenge(id) {
+    const detail=document.getElementById('lab-'+id);detail.open=true;
+    detail.querySelector('summary').focus({preventScroll:true});
+    detail.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+  }
+  document.getElementById('random-decision').addEventListener('click',()=>{
+    const remaining=rules.filter(rule=>!Number.isInteger(state.choices[rule.id]));
+    const pool=(remaining.length?remaining:rules).filter(rule=>rule.id!==previousRandom);
+    const candidate=pool.length?pool:(remaining.length?remaining:rules);
+    const id=candidate[Math.floor(Math.random()*candidate.length)].id;previousRandom=id;openChallenge(id);
+  });
+  document.querySelectorAll('.log-list a').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();openChallenge(link.closest('[data-log]').dataset.log);}));
+  const dock=document.querySelector('.practice-dock');dock.hidden=false;
+  const dockObserver=new IntersectionObserver(entries=>{
+    for(const entry of entries)if(entry.target.id==='my-playbook')dock.classList.toggle('dock-hidden',entry.isIntersecting);
+  },{threshold:.08});dockObserver.observe(document.getElementById('my-playbook'));
+  const reading=document.querySelector('.reading-progress');
+  let frame=0;
+  function updateReading(){frame=0;const available=document.documentElement.scrollHeight-innerHeight;reading.value=available>0?Math.round(scrollY/available*100):0;}
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(updateReading);};
+  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);
+  new ResizeObserver(schedule).observe(document.querySelector('main'));updateReading();
+  render();save();
+}
+function bindScenarioPresets() {
+  const cash=document.querySelector('#cash-check form');
+  const capacity=document.querySelector('#capacity-check form');
+  const exit=document.querySelector('#exit-check form');
+  function set(form,name,value){const field=form.elements.namedItem(name);if(field instanceof RadioNodeList){for(const radio of field)radio.checked=radio.value===value;}else if(field.type==='checkbox')field.checked=value;else field.value=value;}
+  const actions={
+    'accept:delay':()=>set(cash,'terms',105),
+    'accept:markdown':()=>set(cash,'deduction',10000),
+    'accept:reset':()=>{for(const [name,value] of Object.entries({factory:30000,invoice:46000,deposit:50,ship:30,terms:75,deduction:5000}))set(cash,name,value);},
+    'scale:capacity':()=>set(capacity,'capacity',11875),
+    'scale:demand':()=>set(capacity,'committed',15000),
+    'scale:reset':()=>{for(const [name,value] of Object.entries({capacity:9500,committed:12000,pilot:1000,priority:'committed'}))set(capacity,name,value);},
+    'exit:none':()=>set(exit,'earned',0),
+    'exit:full':()=>set(exit,'earned',100),
+    'exit:handover':()=>set(exit,'months',6),
+    'exit:reset':()=>{set(exit,'earned',50);set(exit,'months',12);set(exit,'release',true);},
+  };
+  const forms={accept:cash,scale:capacity,exit:exit};
+  document.querySelectorAll('[data-preset]').forEach(button=>button.addEventListener('click',()=>{
+    actions[button.dataset.preset]();const id=button.dataset.preset.split(':')[0];
+    forms[id].dispatchEvent(new Event('input',{bubbles:true}));
+    document.querySelector('[data-preset-status="'+id+'"]').textContent='Applied: '+button.textContent+'. Adjust the inputs to explore further.';
+    document.querySelectorAll('[data-preset^="'+id+':"]').forEach(other=>other.classList.toggle('preset-selected',other===button));
+  }));
+}
+bindDecisionLab({"validate":{"question":"Five interviews are enthusiastic, but nobody has paid. Where would you put the next $500?","options":[["Offer a small paid trial","A paid trial gives you behavior to compare with the interviews. Set a cost limit and decide what repeat purchases would justify the next test."],["Buy inventory for a larger launch","Inventory commits cash before the interviews have become paid demand. What would a smaller paid test tell you first?"],["Spend it all on a new brand identity","A clearer brand might help, but it leaves the demand question open. First find out why people passed and what they chose instead."]]},"accept":{"question":"A retailer doubles its order. Your cash cannot cover the factory payments. What would you negotiate first?","options":[["Smaller shipments or better payment terms","Put the revised payments on a timeline and test a late receipt or deduction. Accept the order when its cash needs fit your operating commitments."],["Accept now and solve the cash gap later","A larger invoice can make the cash gap larger too. The supplier may need payment before the retailer pays you."],["Turn down every future retail order","The order may work with different terms. Compare a deposit, smaller shipments, and supplier installments before making a blanket rule."]]},"protect":{"question":"A customer pauses a rollout during a patent dispute. What do you do this week?","options":[["Map who can restart it and forecast the cash delay","Include legal costs, payments that may slip, and equipment already committed. Then identify which other work can support operations during the pause."],["Wait for the legal verdict before changing the budget","The court timeline and the customer payment timeline can be different. A strong legal case does not fund payroll during a pause."],["Order more equipment to show confidence","That adds another commitment while the customer can still hold the rollout. Check who controls the restart and what cash covers the delay."]]},"scale":{"question":"A national retailer wants a launch while existing orders already exceed capacity. What would you propose?","options":[["A limited pilot with an explicit allocation rule","Protect commitments, tell customers what you can supply, and set margin and reorder milestones before expanding the pilot."],["Promise national coverage immediately","A large launch can create shortages for both new and existing accounts. Name the capacity and cash required before promising coverage."],["Give inventory to whoever calls most often","That makes allocation difficult to explain and repeat. Agree on criteria such as volume, visibility, and profitability before the calls arrive."]]},"lead":{"question":"A manager still sends you the same routine decisions after you delegate them. What would you change?","options":[["Clarify authority, information, and escalation limits","Give the decision one owner and a review date. At the review, check results and ask what prevented the manager from deciding independently."],["Take every decision back permanently","That may clear today’s queue, but the next queue still depends on you. Find out whether the owner lacks information or authority."],["Measure only whether revenue keeps growing","Revenue can hide repeated delivery and cost problems. Review a few operating measures before the problems reach sales."]]},"finance":{"question":"An investor offers enough for a facility before a small pilot has proved repeat demand. What would you clarify?","options":[["The next milestone, downside cash needs, and investor rights","Challenge the forecast with operating experience. Compare funding the pilot first with the ownership and exit expectations attached to a larger raise."],["Only the size of the check","The amount says little about what it must prove, how long it lasts, or the control and exit expectations you accept."],["Nothing until the cash account is nearly empty","Waiting removes room to compare terms. Price the milestone and reserve while you still have time to choose."]]},"exit":{"question":"The higher headline offer keeps your guarantees and requires a long handover. What belongs in your comparison?","options":[["Closing cash, contingent pay, guarantees, and time","Set your minimum terms first. Test what happens if the earn-out disappoints and confirm who can run the business after closing."],["Headline price alone","A large stated price can include cash you never receive and obligations that remain. Compare the payment conditions and guarantees separately."],["Whether the buyer promises the process will be simple","Turn promises into terms you and your advisors can review. Include the team’s handover and the customer programs the buyer plans to keep."]]}},[{"id":"validate","stage":"Validate the idea","check":["Ask what a lost customer bought instead and what made that option easier to choose.","Decide in advance what paid demand would justify another round of spending."]},{"id":"accept","stage":"Accept an order","check":["Write down the largest cash outlay, the date it occurs, and when the order pays it back.","Read the markdown, returns, and payment clauses before treating the invoice as cash."]},{"id":"protect","stage":"Protect operations","check":["Identify who inside the customer’s company can put the project on hold.","Work out whether cash can cover legal costs, delayed payments, and equipment already ordered."]},{"id":"scale","stage":"Expand capacity","check":["Write a weekly allocation rule so the sales team can give customers a consistent answer.","Agree on what the pilot needs to show before committing to more stores or equipment."]},{"id":"lead","stage":"Lead the team","check":["Give each recurring decision one owner, a limit, and an escalation rule.","Review the few measures that would show a problem before it appears in revenue."]},{"id":"finance","stage":"Raise capital","check":["Write down what the money will pay for, how long it will last, and what result would justify raising more.","Compare the ownership, decision rights, and expectations for an exit before choosing an investor."]},{"id":"exit","stage":"Prepare to exit","check":["Compare cash at closing, contingent payments, remaining liability, and time required after the sale.","Check which customer programs the buyer plans to keep and who will own those relationships after closing."]}]);
+bindScenarioPresets();</script>
 </body>
 </html>
