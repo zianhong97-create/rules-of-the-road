@@ -8,7 +8,7 @@
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
   <meta name="theme-color" content="#101d39">
-  <meta name="design-version" content="starry-chapters-2026-11-29">
+  <meta name="design-version" content="starry-backgrounds-topic-photos-v2">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://zianhong97-create.github.io/rules-of-the-road/">
   <meta property="og:title" content="Rules of the Road | Jason Hong">
@@ -463,79 +463,81 @@ h1 span {display:block}
   .statement .mo-w.is-pending,.rule-title .mo-w.is-pending {color:inherit}
 }
 
-/* A chapter changes the palette; the fixed navigation follows the chapter in view. */
 @media screen {
-  :root,[data-palette="night"] {--bg:#101d39;--paper:#182947;--ink:#f5edda;--muted:#c4cbd6;--line:#53617a;--tint:#203456;--accent:#f1cd6e;color-scheme:dark}
-  [data-palette="blossom"] {--bg:#153e49;--paper:#204b55;--ink:#fff2dc;--muted:#c6d9d7;--line:#5b7b7c;--tint:#2c5960;--accent:#f6dab0}
-  [data-palette="river"] {--bg:#162e44;--paper:#203c50;--ink:#fff0ce;--muted:#c1d3d9;--line:#546f7e;--tint:#29495c;--accent:#edcc70}
-  [data-palette="gold"] {--bg:#e5cd91;--paper:#efe0b4;--ink:#243248;--muted:#48504c;--line:#a89d74;--tint:#d5bc7d;--accent:#344b6c;color-scheme:light}
-  [data-palette="grove"] {--bg:#293c36;--paper:#354b3f;--ink:#f3ead2;--muted:#c6d1bb;--line:#6d7e64;--tint:#40563f;--accent:#e4cf86}
-  [data-palette="sky"] {--bg:#b9ced0;--paper:#d1dfd9;--ink:#233a43;--muted:#425d62;--line:#7c9998;--tint:#a6bfbb;--accent:#3c5946;color-scheme:light}
-  [data-palette="ochre"] {--bg:#b99456;--paper:#d4b77f;--ink:#202f39;--muted:#384747;--line:#89794e;--tint:#c7a66a;--accent:#263f53;color-scheme:light}
-  body {transition:background-color 650ms ease,color 650ms ease}
-  [data-palette="blossom"],[data-palette="river"],[data-palette="grove"] {color-scheme:dark}
-  .site-header {background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(16px);transition:background-color 650ms,color 650ms,border-color 650ms}
+  :root,[data-palette="night"] {--bg:#101d39;--paper:#182947;--ink:#f5edda;--muted:#c4cbd6;--line:#66728a;--tint:#203456;--accent:#f1cd6e;color-scheme:dark}
+  [data-palette="blossom"] {--bg:#13343e;--paper:#204650;--ink:#fff2dc;--muted:#c6d9d7;--line:#779597;--tint:#2c5960;--accent:#f6dab0}
+  [data-palette="river"] {--bg:#122b40;--paper:#203c50;--ink:#fff0ce;--muted:#c1d3d9;--line:#718b9a;--tint:#29495c;--accent:#edcc70}
+  [data-palette="gold"] {--bg:#242d37;--paper:#303c48;--ink:#fff2d6;--muted:#d7d3be;--line:#8d8b73;--tint:#414b4a;--accent:#efd080}
+  [data-palette="grove"] {--bg:#203630;--paper:#30483c;--ink:#f3ead2;--muted:#c6d1bb;--line:#849479;--tint:#40563f;--accent:#e4cf86}
+  [data-palette="sky"] {--bg:#233b49;--paper:#304e5b;--ink:#fff2db;--muted:#cadadd;--line:#7c9998;--tint:#3c5e62;--accent:#ebd6a6}
+  [data-palette="ochre"] {--bg:#3e362c;--paper:#4a4538;--ink:#fff0d0;--muted:#ddd2bc;--line:#a29577;--tint:#5b5340;--accent:#f1d68c}
+  html {background:#101d39}
+  body {background:transparent;isolation:isolate;transition:color 500ms ease}
+  .art-backdrop {position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#101d39}
+  .art-layer {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;will-change:opacity}
+  .art-veil {position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(6,17,36,.85),rgba(6,17,36,.55) 58%,rgba(6,17,36,.68))}
+  .site-header {background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(16px);transition:background-color 500ms,color 500ms,border-color 500ms}
   .brand::before {border-radius:50%;box-shadow:0 0 15px color-mix(in srgb,var(--accent) 35%,transparent)}
-  .hero {position:relative;isolation:isolate;overflow:hidden;min-height:100svh;padding-block:calc(var(--bar) + 78px) 80px}
-  .hero-art {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;z-index:-3;opacity:.75}
-  .hero::before {content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(9,21,43,.92),rgba(9,21,43,.67) 48%,rgba(9,21,43,.35)),linear-gradient(0deg,#101d39 0%,transparent 35%)}
+  .hero {position:relative;min-height:100svh;padding-block:calc(var(--bar) + 78px) 80px;background:transparent;border:0}
   .hero-layout {row-gap:30px;align-items:center}
   .hero__copy {padding-block:24px}
-  h1 {font-size:clamp(5.8rem,10.5vw,10.7rem);line-height:.84;margin:.2em 0 .24em}
+  h1 {font-size:clamp(5.8rem,10.5vw,10.7rem);line-height:.84;margin:.2em 0 .24em;text-shadow:0 3px 32px #07162b88}
   h1 span:last-child {color:var(--accent)}
   .hero-lead {max-width:29ch}
   .hero .docket {background:rgba(15,30,53,.86);backdrop-filter:blur(12px);box-shadow:none;border:1px solid rgba(231,218,182,.35);padding:clamp(22px,3vw,42px)}
-  .hero-art-credit {position:absolute;bottom:20px;left:var(--edge);color:#c4cbd6;font-size:.65rem;letter-spacing:.04em}
-  .hero-art-credit a {text-decoration-color:#53617a}
+  .hero-art-credit {position:absolute;bottom:20px;left:var(--edge);color:#d3d9e0;font-size:.65rem;letter-spacing:.04em}
+  .hero-art-credit a {text-decoration-color:#7c889c}
   .button {background:var(--accent);border-color:var(--accent);color:var(--bg)}
   .button:hover {background:var(--ink);border-color:var(--ink);color:var(--bg)}
-  .chapter,.chapter:nth-of-type(odd),.cash-section,.statement {background:var(--bg);color:var(--ink)}
+  .chapter,.chapter:nth-of-type(odd),.cash-section,.statement {background:transparent;color:var(--ink);border:0}
   .chapter {padding-block:clamp(65px,10vh,120px)}
   .chapter-layout {column-gap:clamp(28px,5vw,76px)}
-  .chapter-notes {margin-top:2.1rem}
-  .chapter h2 {font-size:clamp(3rem,5.4vw,5.5rem)}
-  .chapter .rule-title .mo-w.is-pending,.statement .mo-w.is-pending {color:color-mix(in srgb,var(--ink) 45%,var(--bg))}
+  .chapter-notes {margin-top:2.1rem;padding:clamp(20px,2.5vw,32px);border:1px solid color-mix(in srgb,var(--line) 70%,transparent);background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
+  .chapter-notes .note:first-child {padding-top:0}
+  .chapter h2 {font-size:clamp(3rem,5.4vw,5.5rem);text-shadow:0 3px 26px #07162bb3}
+  .chapter .rule-title .mo-w.is-pending,.statement .mo-w.is-pending {color:color-mix(in srgb,var(--ink) 58%,var(--bg))}
   .chapter .rule-title .mo-w.is-on,.statement .mo-w.is-on {color:var(--ink)}
   .statement strong .mo-w.is-on {color:var(--accent)}
-  .painting {margin-top:1.8rem}
-  .painting-open {position:relative;display:block;width:100%;padding:0;border:0;background:var(--tint);overflow:hidden;cursor:zoom-in;color:#fff}
-  .painting img {display:block;width:100%;height:clamp(220px,24vw,350px);object-fit:cover;transition:transform 800ms cubic-bezier(.2,.7,.2,1),filter 800ms ease}
-  .painting-open:hover img {transform:scale(1.035)}
-  .painting-zoom {position:absolute;right:12px;bottom:12px;background:#101d39e8;border:1px solid #d8d1b460;padding:6px 10px;font-size:.67rem;letter-spacing:.02em}
-  .painting figcaption {display:flex;justify-content:space-between;gap:10px;margin-top:8px;font-size:.64rem;line-height:1.5;color:var(--muted)}
-  #finance .painting img {object-position:center 80%}
-  #exit .painting img {object-position:center 20%}
-  .rule-exercise {background:var(--paper);max-width:none}
+  .case-label,.chapter-label {text-shadow:0 2px 10px #07162b}
+  .topic-photo {margin-top:1.8rem}
+  .photo-open {position:relative;display:block;width:100%;padding:0;border:1px solid #ffffff26;background:var(--tint);overflow:hidden;cursor:zoom-in;color:#fff}
+  .topic-photo img {display:block;width:100%;height:clamp(220px,24vw,350px);object-fit:cover;transition:transform 800ms cubic-bezier(.2,.7,.2,1),filter 800ms ease}
+  .photo-open:hover img {transform:scale(1.025)}
+  .photo-zoom {position:absolute;right:12px;bottom:12px;width:32px;height:32px;display:grid;place-items:center;background:#101d39dc;border:1px solid #d8d1b460;font-size:1rem}
+  #accept .topic-photo img {object-fit:cover;object-position:40% center}
+  #finance .topic-photo img {object-position:65% center}
+  .rule-exercise {background:color-mix(in srgb,var(--paper) 94%,transparent);max-width:none;backdrop-filter:blur(10px)}
   .calc-fields input {background:var(--bg);color:var(--ink);border-color:var(--line)}
-  .calculator {box-shadow:0 20px 65px #00000012}
-  .statement {position:relative;isolation:isolate;overflow:hidden;min-height:100svh}
-  .statement::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101d39f5,#101d39d6),url('assets/starry-night.webp') center 35%/cover}
-  .statement h2 {max-width:21ch}
-  .footer {background:#101d39;color:#c4cbd6}
+  .calculator {background:color-mix(in srgb,var(--paper) 95%,transparent);backdrop-filter:blur(16px);box-shadow:0 20px 65px #00000024}
+  .statement {min-height:100svh}
+  .statement h2 {max-width:21ch;text-shadow:0 3px 30px #07162b}
+  .footer {background:#101d39db;color:#c4cbd6}
   .footer .wrap {display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
-  .art-credits {max-width:60ch;font-size:.67rem}
+  .art-credits {max-width:64ch;font-size:.67rem}
   .art-dialog {max-width:96vw;width:1100px;max-height:96svh;padding:60px 24px 22px;background:#101d39;color:#f5edda;border:1px solid #53617a;overscroll-behavior:contain}
   .art-dialog::backdrop {background:#050e20e8;backdrop-filter:blur(8px)}
   .art-dialog img {display:block;max-width:100%;max-height:calc(90svh - 130px);width:auto;height:auto;margin:auto;object-fit:contain}
   .art-dialog figcaption {font-size:.75rem;margin-top:14px;text-align:center}
   .art-close {position:absolute;right:20px;top:10px;border:0;border-bottom:1px solid #53617a;min-height:44px;background:transparent;color:#f5edda;font:inherit}
   @media (prefers-reduced-motion:no-preference) {
-    .painting:not(.art-arrived) img {transform:scale(1.06);filter:saturate(.65)}
-    .painting.art-arrived img {filter:saturate(1)}
+    .topic-photo:not(.art-arrived) img {transform:scale(1.04);filter:saturate(.65)}
+    .topic-photo.art-arrived img {filter:saturate(1)}
   }
-  @media(max-width:900px) {h1 {font-size:clamp(5rem,10.4vw,8rem)}.painting figcaption {display:block}.painting figcaption span+span {display:none}}
+  @media(max-width:900px) {h1 {font-size:clamp(5rem,10.4vw,8rem)}.chapter-notes {padding:20px}}
   @media(max-width:670px) {
-    .hero {padding-block:calc(var(--bar) + 44px) 65px}.hero__copy {padding:0}.hero-art {object-position:55% center}.hero::before {background:linear-gradient(0deg,#101d39 0%,#101d3980 100%)}
+    .art-layer {object-position:55% center}.art-veil {background:linear-gradient(90deg,#07162bcb,#07162ba3)}
+    .hero {padding-block:calc(var(--bar) + 44px) 65px}.hero__copy {padding:0}
     h1 {font-size:clamp(4.5rem,18vw,7.5rem)}.hero .docket {padding:22px}.hero-art-credit {font-size:.58rem;bottom:15px;max-width:88%}
-    .chapter {padding-block:54px}.chapter h2 {font-size:clamp(3rem,11vw,4.5rem)}.chapter-layout {gap:26px}.chapter-notes {margin-top:0}.painting img {height:240px}.painting figcaption {display:flex}.painting figcaption span+span {display:inline}
+    .chapter {padding-block:54px}.chapter h2 {font-size:clamp(3rem,11vw,4.5rem)}.chapter-layout {gap:26px}.chapter-notes {margin-top:0}.topic-photo img {height:240px}
     .statement {min-height:85svh;padding-block:80px}.art-dialog {padding-inline:12px}.art-dialog figcaption {font-size:.65rem}
   }
   @media(prefers-reduced-motion:reduce) {.chapter .rule-title .mo-w.is-pending,.statement .mo-w.is-pending {color:var(--ink)}}
 }
-@media print {.hero-art,.hero-art-credit,.painting,.art-dialog {display:none!important}}
+@media print {.art-backdrop,.hero-art-credit,.topic-photo,.art-dialog {display:none!important}.chapter-notes {padding:0;backdrop-filter:none}}
 </style>
 </head>
 <body id="top" data-palette="night">
+  <div class="art-backdrop" aria-hidden="true"><img class="art-layer" data-background="night" src="assets/starry-night.webp" alt="" fetchpriority="high" style="opacity:1"><img class="art-layer" data-background="blossom" src="assets/almond.webp" alt=""  style="opacity:0"><img class="art-layer" data-background="river" src="assets/rhone.webp" alt=""  style="opacity:0"><img class="art-layer" data-background="field" src="assets/wheat.webp" alt=""  style="opacity:0"><img class="art-layer" data-background="grove" src="assets/olives.webp" alt=""  style="opacity:0"><img class="art-layer" data-background="cypress" src="assets/cypresses.webp" alt=""  style="opacity:0"><div class="art-veil"></div></div>
   <header class="site-header nav">
     <a class="skip-link" href="#validate">Skip to the rules</a>
     <div class="wrap bar">
@@ -548,7 +550,6 @@ h1 span {display:block}
   </header>
   <main>
     <section class="hero hero--split" data-palette="night" data-enter aria-labelledby="title">
-      <img class="hero-art" src="assets/starry-night.webp" alt="" width="1280" height="1014" fetchpriority="high">
       <div class="wrap hero-layout">
         <div class="hero__copy">
           <p class="kicker">BAEP 553 · Final project</p>
@@ -582,7 +583,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">01</span> Validate the idea</p>
           <h2 class="rule-title" id="validate-heading" data-rule-highlight aria-label="Find out why the customer passed.">Find out why the customer passed.</h2>
           <p class="case-label">Pivot vignette and Perfect Fitness <span aria-hidden="true">/</span> <span>Week 4 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="blossom" aria-label="Enlarge Almond Blossom"><img src="assets/almond.webp" alt="White almond blossoms branching across a turquoise sky." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>Almond Blossom, 1890</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="validate" aria-label="Enlarge photo: Two people in conversation at a café table."><img src="assets/topic-validate.webp" alt="Two people in conversation at a café table." data-source="stand-in" data-subject="validate" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
     <form class="rule-exercise no-print" id="evidence-exercise" aria-labelledby="evidence-title">
       <p class="minor-heading">Test your judgment</p>
@@ -607,7 +608,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">02</span> Accept an order</p>
           <h2 class="rule-title" id="accept-heading" data-rule-highlight aria-label="Calculate how much cash the order needs.">Calculate how much cash the order needs.</h2>
           <p class="case-label">Perfect Pushup and Perfect Pullup <span aria-hidden="true">/</span> <span>Week 4 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="river" aria-label="Enlarge Starry Night Over the Rhône"><img src="assets/rhone.webp" alt="Golden lights reflecting across a blue river under a starry sky." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>Starry Night Over the Rhône, 1888</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="accept" aria-label="Enlarge photo: Warehouse shelves filled with boxed inventory awaiting shipment."><img src="assets/topic-accept.webp" alt="Warehouse shelves filled with boxed inventory awaiting shipment." data-source="stand-in" data-subject="accept" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
         </div>
         <div class="chapter-notes">
@@ -618,7 +619,7 @@ h1 span {display:block}
         </div>
       </div>
     </section>
-    <section class="cash-section section" id="cash-check" data-palette="river" aria-labelledby="cash-heading" style="--h:1">
+    <section class="cash-section section" id="cash-check" data-chapter="accept" data-palette="river" aria-labelledby="cash-heading" style="--h:1">
       <div class="wrap">
   <form class="calculator frame" aria-labelledby="cash-heading" autocomplete="off">
     <div>
@@ -654,7 +655,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">03</span> Protect operations</p>
           <h2 class="rule-title" id="protect-heading" data-rule-highlight aria-label="Plan for a customer project to pause.">Plan for a customer project to pause.</h2>
           <p class="case-label">Rod’s patent-protection discussion <span aria-hidden="true">/</span> <span>Week 8 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="field" aria-label="Enlarge Wheatfield with Crows"><img src="assets/wheat.webp" alt="Dark crows above a golden wheatfield beneath a deep blue sky." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>Wheatfield with Crows, 1890</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="protect" aria-label="Enlarge photo: Hands reviewing and signing documents at a desk."><img src="assets/topic-protect.webp" alt="Hands reviewing and signing documents at a desk." data-source="stand-in" data-subject="protect" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
     <form class="rule-exercise no-print" id="pause-exercise" aria-labelledby="pause-title">
       <p class="minor-heading">Stress-test the cash</p>
@@ -685,7 +686,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">04</span> Expand capacity</p>
           <h2 class="rule-title" id="scale-heading" data-rule-highlight aria-label="Protect existing orders when capacity runs short.">Protect existing orders when capacity runs short.</h2>
           <p class="case-label">Health-Ade <span aria-hidden="true">/</span> <span>Week 3 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="grove" aria-label="Enlarge The Olive Trees"><img src="assets/olives.webp" alt="Twisting olive trees and blue hills under rolling white clouds." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>The Olive Trees, 1889</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="scale" aria-label="Enlarge photo: Bottles moving through an automated filling line."><img src="assets/topic-scale.webp" alt="Bottles moving through an automated filling line." data-source="stand-in" data-subject="scale" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
         </div>
         <div class="chapter-notes">
@@ -696,7 +697,7 @@ h1 span {display:block}
         </div>
       </div>
     </section>
-    <section class="cash-section section" id="capacity-check" data-palette="grove" aria-labelledby="capacity-heading" style="--h:1">
+    <section class="cash-section section" id="capacity-check" data-chapter="scale" data-palette="grove" aria-labelledby="capacity-heading" style="--h:1">
       <div class="wrap">
   <form class="calculator frame exercise" autocomplete="off" aria-labelledby="capacity-heading">
     <div>
@@ -736,7 +737,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">05</span> Lead the team</p>
           <h2 class="rule-title" id="lead-heading" data-rule-highlight aria-label="Give recurring decisions an owner.">Give recurring decisions an owner.</h2>
           <p class="case-label">Entrepreneur vs. Entrepreneur-CEO <span aria-hidden="true">/</span> <span>Week 5 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="cypress" aria-label="Enlarge Wheat Field with Cypresses"><img src="assets/cypresses.webp" alt="Golden wheat, tall cypress trees, and a sky full of curling clouds." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>Wheat Field with Cypresses, 1889</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="lead" aria-label="Enlarge photo: A team working through notes together around a table."><img src="assets/topic-lead.webp" alt="A team working through notes together around a table." data-source="stand-in" data-subject="lead" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
     <form class="rule-exercise no-print" id="owner-exercise" aria-labelledby="owner-title">
       <p class="minor-heading">Make the handoff</p>
@@ -761,7 +762,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">06</span> Raise capital</p>
           <h2 class="rule-title" id="finance-heading" data-rule-highlight aria-label="Tie the raise to a specific milestone.">Tie the raise to a specific milestone.</h2>
           <p class="case-label">Parcel Pending and Health-Ade <span aria-hidden="true">/</span> <span>Week 2 paper</span> <span aria-hidden="true">·</span> <span>Week 3 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="field" aria-label="Enlarge Wheatfield with Crows"><img src="assets/wheat.webp" alt="Dark crows above a golden wheatfield beneath a deep blue sky." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>Wheatfield with Crows, 1890</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="finance" aria-label="Enlarge photo: A calculator and pen beside a sheet of paper for financial planning."><img src="assets/topic-finance.webp" alt="A calculator and pen beside a sheet of paper for financial planning." data-source="stand-in" data-subject="finance" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
     <form class="rule-exercise no-print" id="milestone-exercise" aria-labelledby="milestone-title">
       <p class="minor-heading">Size the next commitment</p>
@@ -789,7 +790,7 @@ h1 span {display:block}
           <p class="chapter-label"><span class="section-num">07</span> Prepare to exit</p>
           <h2 class="rule-title" id="exit-heading" data-rule-highlight aria-label="Decide what you need from a sale.">Decide what you need from a sale.</h2>
           <p class="case-label">Overnight Express <span aria-hidden="true">/</span> <span>Week 6 paper</span></p>
-          <figure class="painting"><button class="painting-open" type="button" data-art="night" aria-label="Enlarge The Starry Night"><img src="assets/starry-night.webp" alt="A swirling blue night sky and golden stars over a quiet village." loading="lazy" decoding="async" width="1280" height="820"><span class="painting-zoom" aria-hidden="true">View painting ↗</span></button><figcaption><span>The Starry Night, 1889</span><span>Vincent van Gogh</span></figcaption></figure>
+          <figure class="topic-photo"><button class="photo-open" type="button" data-photo="exit" aria-label="Enlarge photo: Two people shaking hands across a table with business documents."><img src="assets/topic-exit.webp" alt="Two people shaking hands across a table with business documents." data-source="stand-in" data-subject="exit" loading="lazy" decoding="async" width="1200" height="800"><span class="photo-zoom" aria-hidden="true">↗</span></button></figure>
           
         </div>
         <div class="chapter-notes">
@@ -800,7 +801,7 @@ h1 span {display:block}
         </div>
       </div>
     </section>
-    <section class="cash-section section" id="exit-check" data-palette="night" aria-labelledby="offers-heading" style="--h:1">
+    <section class="cash-section section" id="exit-check" data-chapter="exit" data-palette="night" aria-labelledby="offers-heading" style="--h:1">
       <div class="wrap">
   <form class="calculator frame exercise" autocomplete="off" aria-labelledby="offers-heading">
     <div>
@@ -846,8 +847,8 @@ h1 span {display:block}
       </div>
     </section>
   </main>
-  <footer class="footer"><div class="wrap"><span>Jason Hong · BAEP 553</span><p class="art-credits">Paintings by Vincent van Gogh · Public domain. Images from Wikimedia Commons and The Metropolitan Museum of Art. Open a painting for its collection and source.</p></div></footer>
-  <dialog class="art-dialog" aria-label="Painting viewer"><button class="art-close" type="button" aria-label="Close painting">Close ×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+  <footer class="footer"><div class="wrap"><span>Jason Hong · BAEP 553</span><p class="art-credits">Background paintings: Vincent van Gogh, public domain · Wikimedia Commons / The Met. Topic photographs: Unsplash; illustrative, not photographs of the cases. Open a photo for its photographer and source. <a href="https://unsplash.com/license" target="_blank" rel="noopener">Photo license</a>.</p></div></footer>
+  <dialog class="art-dialog" aria-label="Photo viewer"><button class="art-close" type="button" aria-label="Close photo">Close ×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
   <script type="module">function estimateCash({ factory, invoice, deposit, ship, terms, deduction }) {
   const amounts = [factory, invoice, deposit, ship, terms, deduction];
   if (amounts.some(value => !Number.isFinite(value) || value < 0) || deposit > 100) return null;
@@ -1136,14 +1137,29 @@ if (!preference.matches) {
 }
 
 const paletteSections = [...document.querySelectorAll('main > [data-palette]')];
+const backgroundLayers = [...document.querySelectorAll('[data-background]')];
+const backgroundKeys = {"validate":"blossom","accept":"river","protect":"field","scale":"grove","lead":"cypress","finance":"field","exit":"night"};
+const backgroundFor = section => backgroundKeys[section.dataset.chapter || section.id] || 'night';
 let paletteFrame = 0;
 function updatePalette() {
   paletteFrame = 0;
-  const position = innerHeight * .38;
-  const active = paletteSections.find(section => {
-    const rect = section.getBoundingClientRect();
-    return rect.top <= position && rect.bottom > position;
-  }) || paletteSections[0];
+  const anchor = innerHeight * .20;
+  let index = 0;
+  for (let i=1; i<paletteSections.length; i++) {
+    if (paletteSections[i].getBoundingClientRect().top <= anchor) index = i;
+    else break;
+  }
+  const current = paletteSections[index];
+  const next = paletteSections[index + 1];
+  const progress = next ? Math.max(0,Math.min(1,(anchor + innerHeight * .60 - next.getBoundingClientRect().top)/(innerHeight * .60))) : 0;
+  const mix = preference.matches ? (progress >= .5 ? 1 : 0) : progress * progress * (3 - 2 * progress);
+  const currentKey = backgroundFor(current), nextKey = next ? backgroundFor(next) : currentKey;
+  for (const layer of backgroundLayers) {
+    const key = layer.dataset.background;
+    layer.style.opacity = key === currentKey ? 1 : key === nextKey ? mix : 0;
+    layer.style.zIndex = currentKey !== nextKey && key === nextKey ? 1 : 0;
+  }
+  const active = next && mix > .5 ? next : current;
   if (document.body.dataset.palette !== active.dataset.palette) {
     document.body.dataset.palette = active.dataset.palette;
     document.querySelector('meta[name="theme-color"]').content = getComputedStyle(active).getPropertyValue('--bg').trim();
@@ -1159,17 +1175,17 @@ const revealObserver = new IntersectionObserver(entries => {
     revealObserver.unobserve(entry.target);
   }
 }, {threshold:.12});
-document.querySelectorAll('.painting').forEach(el => revealObserver.observe(el));
-const artworkData = {"night":{"file":"starry-night.webp","title":"The Starry Night","year":"1889","source":"https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg","alt":"A swirling blue night sky and golden stars over a quiet village."},"blossom":{"file":"almond.webp","title":"Almond Blossom","year":"1890","source":"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg","alt":"White almond blossoms branching across a turquoise sky."},"river":{"file":"rhone.webp","title":"Starry Night Over the Rhône","year":"1888","source":"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg","alt":"Golden lights reflecting across a blue river under a starry sky."},"field":{"file":"wheat.webp","title":"Wheatfield with Crows","year":"1890","source":"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg","alt":"Dark crows above a golden wheatfield beneath a deep blue sky."},"grove":{"file":"olives.webp","title":"The Olive Trees","year":"1889","source":"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Olive_Trees_-_Google_Art_Project.jpg","alt":"Twisting olive trees and blue hills under rolling white clouds."},"cypress":{"file":"cypresses.webp","title":"Wheat Field with Cypresses","year":"1889","source":"https://www.metmuseum.org/art/collection/search/436535","alt":"Golden wheat, tall cypress trees, and a sky full of curling clouds."}};
+document.querySelectorAll('.topic-photo').forEach(el => revealObserver.observe(el));
+const artworkData = {"validate":{"id":"validate","file":"validate.webp","source":"https://unsplash.com/photos/two-men-talking-at-cafe-table-UCvLUv16zVE","author":"AMONWAT DUMKRUT","alt":"Two people in conversation at a café table.","image":"https://images.unsplash.com/photo-1787625794064-af7a5753883a?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"accept":{"id":"accept","file":"accept.webp","source":"https://unsplash.com/photos/warehouse-shelving-with-cardboard-boxes-jcav1COVvOc","author":"Jacques Dillies","alt":"Warehouse shelves filled with boxed inventory awaiting shipment.","image":"https://images.unsplash.com/photo-1627309366653-2dedc084cdf1?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"protect":{"id":"protect","file":"protect.webp","source":"https://unsplash.com/photos/a-woman-sitting-at-a-table-with-lots-of-papers-ZH4FUYiaczY","author":"Dimitri Karastelev","alt":"Hands reviewing and signing documents at a desk.","image":"https://images.unsplash.com/photo-1635859890085-ec8cb5466806?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"scale":{"id":"scale","file":"scale.webp","source":"https://unsplash.com/photos/bottles-being-filled-on-an-automated-production-line-GiuvVfcNFzY","author":"Mina Rad","alt":"Bottles moving through an automated filling line.","image":"https://images.unsplash.com/photo-1745420052527-a75fcc6aba58?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"lead":{"id":"lead","file":"lead.webp","source":"https://unsplash.com/photos/people-sitting-on-chair-in-front-of-table-while-holding-pens-during-daytime-KdeqA3aTnBY","author":"Dylan Gillis","alt":"A team working through notes together around a table.","image":"https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"finance":{"id":"finance","file":"finance.webp","source":"https://unsplash.com/photos/black-calculator-beside-black-pen-on-white-printer-paper-I3HPUolh5hA","author":"Mediamodifier","alt":"A calculator and pen beside a sheet of paper for financial planning.","image":"https://images.unsplash.com/photo-1625225233840-695456021cde?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"},"exit":{"id":"exit","file":"exit.webp","source":"https://unsplash.com/photos/two-businessmen-shaking-hands-across-a-table-lZXX-QVdyXY","author":"Vitaly Gariev","alt":"Two people shaking hands across a table with business documents.","image":"https://images.unsplash.com/photo-1758519288905-38b7b00c1023?w=1200&q=85&fit=max&fm=jpg","license":"Unsplash License"}};
 const artDialog = document.querySelector('.art-dialog');
-document.querySelectorAll('[data-art]').forEach(button => button.addEventListener('click', () => {
-  const art = artworkData[button.dataset.art];
+document.querySelectorAll('[data-photo]').forEach(button => button.addEventListener('click', () => {
+  const art = artworkData[button.dataset.photo];
   const image = artDialog.querySelector('img');
-  image.src = 'assets/' + art.file;
+  image.src = 'assets/topic-' + art.file;
   image.alt = art.alt;
   const caption = artDialog.querySelector('figcaption');
-  caption.replaceChildren(document.createTextNode('Vincent van Gogh · ' + art.title + ', ' + art.year + ' · '));
-  const source = document.createElement('a'); source.href = art.source; source.textContent = 'Collection & source'; source.target = '_blank'; source.rel = 'noopener'; caption.append(source);
+  caption.replaceChildren(document.createTextNode('Photo: ' + art.author + ' · '));
+  const source = document.createElement('a'); source.href = art.source; source.textContent = 'Unsplash source'; source.target = '_blank'; source.rel = 'noopener'; caption.append(source);
   artDialog.showModal();
 }));
 artDialog.querySelector('.art-close').addEventListener('click', () => artDialog.close());
